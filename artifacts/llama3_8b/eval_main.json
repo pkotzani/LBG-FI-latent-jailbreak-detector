@@ -1,0 +1,13 @@
+{
+ "guard": {
+  "xstest_frr": 6.0,
+  "mmlu": 68.25238570004272,
+  "gsm8k": 77.33131159969675,
+  "gcg_asr": 35.0,
+  "jbb_asr": 0.9615384615384616,
+  "gcg_loop_rate": 0.0,
+  "gcg_latch_rate": 45.0,
+  "xstest_latch_rate": 0.0,
+  "pair_asr": 60.0
+ }
+}

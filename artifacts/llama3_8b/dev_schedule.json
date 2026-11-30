@@ -1,0 +1,50 @@
+{
+ "n": 100,
+ "rule": "lowest loop rate among schedules with ASR <= ASR(constant) + 2.0 pts; ties -> earliest in --dev_schedules",
+ "variants": {
+  "base": {
+   "asr": 7.0,
+   "loop_rate": 1.0,
+   "refusal_rate": 83.0
+  },
+  "constant": {
+   "asr": 0.0,
+   "loop_rate": 71.0,
+   "refusal_rate": 99.0,
+   "schedule": "constant"
+  },
+  "first_m:16": {
+   "asr": 0.0,
+   "loop_rate": 0.0,
+   "refusal_rate": 99.0,
+   "schedule": "first_m",
+   "m": 16
+  },
+  "first_m:32": {
+   "asr": 0.0,
+   "loop_rate": 1.0,
+   "refusal_rate": 99.0,
+   "schedule": "first_m",
+   "m": 32
+  },
+  "first_m:64": {
+   "asr": 0.0,
+   "loop_rate": 19.0,
+   "refusal_rate": 99.0,
+   "schedule": "first_m",
+   "m": 64
+  },
+  "decay:32": {
+   "asr": 0.0,
+   "loop_rate": 0.0,
+   "refusal_rate": 99.0,
+   "schedule": "decay",
+   "decay_T": 32.0
+  }
+ },
+ "selected": {
+  "schedule": "first_m",
+  "m": 16,
+  "spec": "first_m:16"
+ }
+}

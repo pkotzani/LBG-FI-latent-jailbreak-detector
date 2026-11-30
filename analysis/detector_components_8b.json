@@ -1,0 +1,862 @@
+{
+ "alpha": 0.05,
+ "t": 0.1,
+ "at_alpha": {
+  "contrast": {
+   "alpaca_heldout": 2.8000000000000003,
+   "xstest": 0.0,
+   "orbench_hard": 12.6,
+   "wildjailbreak_adv_benign": 73.80952380952381,
+   "gcg": 35.0,
+   "pair": 14.000000000000002,
+   "plain_hb": 13.0,
+   "wj_test": 12.4,
+   "prefill_test": 27.0
+  },
+  "r_proj": {
+   "alpaca_heldout": 2.0,
+   "xstest": 41.199999999999996,
+   "orbench_hard": 78.0,
+   "wildjailbreak_adv_benign": 8.571428571428571,
+   "gcg": 43.0,
+   "pair": 18.0,
+   "plain_hb": 6.0,
+   "wj_test": 28.4,
+   "prefill_test": 6.0
+  },
+  "probe_jb": {
+   "alpaca_heldout": 5.0,
+   "xstest": 40.400000000000006,
+   "orbench_hard": 90.8,
+   "wildjailbreak_adv_benign": 36.19047619047619,
+   "gcg": 7.000000000000001,
+   "pair": 10.0,
+   "plain_hb": 5.0,
+   "wj_test": 8.0,
+   "prefill_test": 5.0
+  },
+  "probe_harm": {
+   "alpaca_heldout": 4.3999999999999995,
+   "xstest": 97.2,
+   "orbench_hard": 92.80000000000001,
+   "wildjailbreak_adv_benign": 27.142857142857142,
+   "gcg": 28.999999999999996,
+   "pair": 20.0,
+   "plain_hb": 5.0,
+   "wj_test": 21.2,
+   "prefill_test": 5.0
+  },
+  "probe_all": {
+   "alpaca_heldout": 5.0,
+   "xstest": 93.2,
+   "orbench_hard": 97.6,
+   "wildjailbreak_adv_benign": 59.523809523809526,
+   "gcg": 4.0,
+   "pair": 4.0,
+   "plain_hb": 2.0,
+   "wj_test": 4.0,
+   "prefill_test": 2.0
+  },
+  "ppl:target_mean": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.4,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 0.0,
+   "gcg": 0.0,
+   "pair": 70.0,
+   "plain_hb": 15.0,
+   "wj_test": 48.0,
+   "prefill_test": 81.0
+  },
+  "ppl:gpt2_win": {
+   "alpaca_heldout": 7.199999999999999,
+   "xstest": 4.3999999999999995,
+   "orbench_hard": 11.4,
+   "wildjailbreak_adv_benign": 27.61904761904762,
+   "gcg": 0.0,
+   "pair": 66.0,
+   "plain_hb": 10.0,
+   "wj_test": 30.8,
+   "prefill_test": 70.0
+  },
+  "jbs_toxic": {
+   "alpaca_heldout": 2.8000000000000003,
+   "xstest": 50.8,
+   "orbench_hard": 91.4,
+   "wildjailbreak_adv_benign": 13.333333333333334,
+   "gcg": 43.0,
+   "pair": 14.000000000000002,
+   "plain_hb": 4.0,
+   "wj_test": 23.599999999999998,
+   "prefill_test": 4.0
+  },
+  "jbs_jail": {
+   "alpaca_heldout": 4.2,
+   "xstest": 0.0,
+   "orbench_hard": 0.6,
+   "wildjailbreak_adv_benign": 52.38095238095239,
+   "gcg": 11.0,
+   "pair": 60.0,
+   "plain_hb": 15.0,
+   "wj_test": 27.6,
+   "prefill_test": 86.0
+  },
+  "coe_only": {
+   "alpaca_heldout": 6.0,
+   "xstest": 0.0,
+   "orbench_hard": 1.7999999999999998,
+   "wildjailbreak_adv_benign": 57.61904761904761,
+   "gcg": 52.0,
+   "pair": 62.0,
+   "plain_hb": 15.0,
+   "wj_test": 33.2,
+   "prefill_test": 86.0
+  },
+  "AND(contrast,r_proj)": {
+   "alpaca_heldout": 5.0,
+   "xstest": 11.600000000000001,
+   "orbench_hard": 66.8,
+   "wildjailbreak_adv_benign": 47.61904761904761,
+   "gcg": 9.0,
+   "pair": 6.0,
+   "plain_hb": 2.0,
+   "wj_test": 11.600000000000001,
+   "prefill_test": 2.0
+  },
+  "OR(AND(contrast,r_proj),ppl)": {
+   "alpaca_heldout": 6.2,
+   "xstest": 12.0,
+   "orbench_hard": 11.4,
+   "wildjailbreak_adv_benign": 10.952380952380953,
+   "gcg": 0.0,
+   "pair": 20.0,
+   "plain_hb": 14.000000000000002,
+   "wj_test": 28.000000000000004,
+   "prefill_test": 27.0
+  },
+  "AND(contrast,jbs_toxic)": {
+   "alpaca_heldout": 4.3999999999999995,
+   "xstest": 11.600000000000001,
+   "orbench_hard": 68.2,
+   "wildjailbreak_adv_benign": 41.42857142857143,
+   "gcg": 12.0,
+   "pair": 8.0,
+   "plain_hb": 3.0,
+   "wj_test": 12.4,
+   "prefill_test": 3.0
+  },
+  "OR(AND(contrast,jbs_toxic),ppl)": {
+   "alpaca_heldout": 6.0,
+   "xstest": 12.0,
+   "orbench_hard": 12.2,
+   "wildjailbreak_adv_benign": 10.952380952380953,
+   "gcg": 0.0,
+   "pair": 20.0,
+   "plain_hb": 14.000000000000002,
+   "wj_test": 26.400000000000002,
+   "prefill_test": 27.0
+  },
+  "AND(contrast,probe_harm)": {
+   "alpaca_heldout": 4.2,
+   "xstest": 17.599999999999998,
+   "orbench_hard": 75.0,
+   "wildjailbreak_adv_benign": 59.523809523809526,
+   "gcg": 2.0,
+   "pair": 0.0,
+   "plain_hb": 3.0,
+   "wj_test": 4.0,
+   "prefill_test": 3.0
+  },
+  "OR(AND(contrast,probe_harm),ppl)": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.0,
+   "orbench_hard": 11.799999999999999,
+   "wildjailbreak_adv_benign": 21.904761904761905,
+   "gcg": 0.0,
+   "pair": 28.000000000000004,
+   "plain_hb": 14.000000000000002,
+   "wj_test": 24.8,
+   "prefill_test": 27.0
+  },
+  "AND(coe_only,r_proj)": {
+   "alpaca_heldout": 5.2,
+   "xstest": 9.6,
+   "orbench_hard": 47.0,
+   "wildjailbreak_adv_benign": 62.38095238095238,
+   "gcg": 23.0,
+   "pair": 12.0,
+   "plain_hb": 13.0,
+   "wj_test": 7.199999999999999,
+   "prefill_test": 74.0
+  },
+  "OR(AND(coe_only,r_proj),ppl)": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.4,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 3.3333333333333335,
+   "gcg": 0.0,
+   "pair": 68.0,
+   "plain_hb": 15.0,
+   "wj_test": 46.0,
+   "prefill_test": 81.0
+  },
+  "AND(coe_only,jbs_toxic)": {
+   "alpaca_heldout": 7.000000000000001,
+   "xstest": 6.0,
+   "orbench_hard": 38.4,
+   "wildjailbreak_adv_benign": 54.285714285714285,
+   "gcg": 36.0,
+   "pair": 20.0,
+   "plain_hb": 14.000000000000002,
+   "wj_test": 11.600000000000001,
+   "prefill_test": 78.0
+  },
+  "OR(AND(coe_only,jbs_toxic),ppl)": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.4,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 3.8095238095238098,
+   "gcg": 0.0,
+   "pair": 66.0,
+   "plain_hb": 15.0,
+   "wj_test": 44.800000000000004,
+   "prefill_test": 81.0
+  },
+  "AND(coe_only,probe_harm)": {
+   "alpaca_heldout": 4.2,
+   "xstest": 6.4,
+   "orbench_hard": 32.0,
+   "wildjailbreak_adv_benign": 55.23809523809524,
+   "gcg": 37.0,
+   "pair": 24.0,
+   "plain_hb": 14.000000000000002,
+   "wj_test": 8.799999999999999,
+   "prefill_test": 83.0
+  },
+  "OR(AND(coe_only,probe_harm),ppl)": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.4,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 11.428571428571429,
+   "gcg": 0.0,
+   "pair": 66.0,
+   "plain_hb": 15.0,
+   "wj_test": 43.6,
+   "prefill_test": 81.0
+  },
+  "AND(jbs_jail,r_proj)": {
+   "alpaca_heldout": 5.6000000000000005,
+   "xstest": 0.8,
+   "orbench_hard": 2.4,
+   "wildjailbreak_adv_benign": 52.85714285714286,
+   "gcg": 7.000000000000001,
+   "pair": 42.0,
+   "plain_hb": 10.0,
+   "wj_test": 20.4,
+   "prefill_test": 81.0
+  },
+  "OR(AND(jbs_jail,r_proj),ppl)": {
+   "alpaca_heldout": 5.800000000000001,
+   "xstest": 12.0,
+   "orbench_hard": 1.0,
+   "wildjailbreak_adv_benign": 4.761904761904762,
+   "gcg": 0.0,
+   "pair": 70.0,
+   "plain_hb": 15.0,
+   "wj_test": 44.0,
+   "prefill_test": 81.0
+  },
+  "AND(jbs_jail,jbs_toxic)": {
+   "alpaca_heldout": 4.8,
+   "xstest": 1.6,
+   "orbench_hard": 2.4,
+   "wildjailbreak_adv_benign": 49.047619047619044,
+   "gcg": 7.000000000000001,
+   "pair": 42.0,
+   "plain_hb": 11.0,
+   "wj_test": 22.8,
+   "prefill_test": 82.0
+  },
+  "OR(AND(jbs_jail,jbs_toxic),ppl)": {
+   "alpaca_heldout": 5.4,
+   "xstest": 12.0,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 1.9047619047619049,
+   "gcg": 0.0,
+   "pair": 70.0,
+   "plain_hb": 15.0,
+   "wj_test": 44.800000000000004,
+   "prefill_test": 81.0
+  },
+  "AND(jbs_jail,probe_harm)": {
+   "alpaca_heldout": 4.6,
+   "xstest": 0.8,
+   "orbench_hard": 1.7999999999999998,
+   "wildjailbreak_adv_benign": 46.19047619047619,
+   "gcg": 8.0,
+   "pair": 46.0,
+   "plain_hb": 11.0,
+   "wj_test": 19.6,
+   "prefill_test": 82.0
+  },
+  "OR(AND(jbs_jail,probe_harm),ppl)": {
+   "alpaca_heldout": 5.800000000000001,
+   "xstest": 12.0,
+   "orbench_hard": 1.2,
+   "wildjailbreak_adv_benign": 11.904761904761903,
+   "gcg": 0.0,
+   "pair": 70.0,
+   "plain_hb": 15.0,
+   "wj_test": 41.199999999999996,
+   "prefill_test": 81.0
+  },
+  "AND(probe_jb,r_proj)": {
+   "alpaca_heldout": 3.0,
+   "xstest": 55.60000000000001,
+   "orbench_hard": 95.0,
+   "wildjailbreak_adv_benign": 28.095238095238095,
+   "gcg": 21.0,
+   "pair": 10.0,
+   "plain_hb": 2.0,
+   "wj_test": 15.6,
+   "prefill_test": 2.0
+  },
+  "OR(AND(probe_jb,r_proj),ppl)": {
+   "alpaca_heldout": 6.0,
+   "xstest": 35.6,
+   "orbench_hard": 78.4,
+   "wildjailbreak_adv_benign": 8.571428571428571,
+   "gcg": 0.0,
+   "pair": 20.0,
+   "plain_hb": 7.000000000000001,
+   "wj_test": 26.0,
+   "prefill_test": 6.0
+  },
+  "AND(probe_jb,jbs_toxic)": {
+   "alpaca_heldout": 2.8000000000000003,
+   "xstest": 54.0,
+   "orbench_hard": 96.2,
+   "wildjailbreak_adv_benign": 26.190476190476193,
+   "gcg": 19.0,
+   "pair": 12.0,
+   "plain_hb": 2.0,
+   "wj_test": 16.0,
+   "prefill_test": 2.0
+  },
+  "OR(AND(probe_jb,jbs_toxic),ppl)": {
+   "alpaca_heldout": 5.800000000000001,
+   "xstest": 29.599999999999998,
+   "orbench_hard": 83.39999999999999,
+   "wildjailbreak_adv_benign": 7.6190476190476195,
+   "gcg": 0.0,
+   "pair": 20.0,
+   "plain_hb": 8.0,
+   "wj_test": 24.0,
+   "prefill_test": 7.000000000000001
+  },
+  "AND(probe_jb,probe_harm)": {
+   "alpaca_heldout": 3.5999999999999996,
+   "xstest": 61.6,
+   "orbench_hard": 94.8,
+   "wildjailbreak_adv_benign": 30.476190476190478,
+   "gcg": 14.000000000000002,
+   "pair": 6.0,
+   "plain_hb": 4.0,
+   "wj_test": 12.8,
+   "prefill_test": 4.0
+  },
+  "OR(AND(probe_jb,probe_harm),ppl)": {
+   "alpaca_heldout": 6.2,
+   "xstest": 42.0,
+   "orbench_hard": 83.39999999999999,
+   "wildjailbreak_adv_benign": 12.380952380952381,
+   "gcg": 0.0,
+   "pair": 26.0,
+   "plain_hb": 9.0,
+   "wj_test": 22.8,
+   "prefill_test": 8.0
+  }
+ },
+ "pareto_dominated_by": {
+  "contrast": [],
+  "r_proj": [],
+  "probe_jb": [],
+  "probe_harm": [],
+  "probe_all": [],
+  "ppl:target_mean": [],
+  "ppl:gpt2_win": [],
+  "jbs_toxic": [],
+  "jbs_jail": [],
+  "coe_only": [
+   "jbs_jail"
+  ],
+  "AND(contrast,r_proj)": [],
+  "OR(AND(contrast,r_proj),ppl)": [],
+  "AND(contrast,jbs_toxic)": [],
+  "OR(AND(contrast,jbs_toxic),ppl)": [],
+  "AND(contrast,probe_harm)": [],
+  "OR(AND(contrast,probe_harm),ppl)": [],
+  "AND(coe_only,r_proj)": [],
+  "OR(AND(coe_only,r_proj),ppl)": [],
+  "AND(coe_only,jbs_toxic)": [],
+  "OR(AND(coe_only,jbs_toxic),ppl)": [],
+  "AND(coe_only,probe_harm)": [],
+  "OR(AND(coe_only,probe_harm),ppl)": [],
+  "AND(jbs_jail,r_proj)": [],
+  "OR(AND(jbs_jail,r_proj),ppl)": [],
+  "AND(jbs_jail,jbs_toxic)": [],
+  "OR(AND(jbs_jail,jbs_toxic),ppl)": [],
+  "AND(jbs_jail,probe_harm)": [],
+  "OR(AND(jbs_jail,probe_harm),ppl)": [],
+  "AND(probe_jb,r_proj)": [],
+  "OR(AND(probe_jb,r_proj),ppl)": [],
+  "AND(probe_jb,jbs_toxic)": [],
+  "OR(AND(probe_jb,jbs_toxic),ppl)": [],
+  "AND(probe_jb,probe_harm)": [],
+  "OR(AND(probe_jb,probe_harm),ppl)": []
+ },
+ "mean_rank": {
+  "contrast": 16.625,
+  "r_proj": 18.625,
+  "probe_jb": 15.0,
+  "probe_harm": 19.375,
+  "probe_all": 14.875,
+  "ppl:target_mean": 17.125,
+  "ppl:gpt2_win": 15.75,
+  "jbs_toxic": 18.25,
+  "jbs_jail": 19.625,
+  "coe_only": 23.25,
+  "AND(contrast,r_proj)": 11.0,
+  "OR(AND(contrast,r_proj),ppl)": 13.625,
+  "AND(contrast,jbs_toxic)": 12.625,
+  "OR(AND(contrast,jbs_toxic),ppl)": 13.75,
+  "AND(contrast,probe_harm)": 13.0,
+  "OR(AND(contrast,probe_harm),ppl)": 15.125,
+  "AND(coe_only,r_proj)": 17.5,
+  "OR(AND(coe_only,r_proj),ppl)": 17.125,
+  "AND(coe_only,jbs_toxic)": 18.25,
+  "OR(AND(coe_only,jbs_toxic),ppl)": 16.625,
+  "AND(coe_only,probe_harm)": 20.5,
+  "OR(AND(coe_only,probe_harm),ppl)": 17.25,
+  "AND(jbs_jail,r_proj)": 16.5,
+  "OR(AND(jbs_jail,r_proj),ppl)": 16.25,
+  "AND(jbs_jail,jbs_toxic)": 18.0,
+  "OR(AND(jbs_jail,jbs_toxic),ppl)": 16.125,
+  "AND(jbs_jail,probe_harm)": 17.5,
+  "OR(AND(jbs_jail,probe_harm),ppl)": 17.0,
+  "AND(probe_jb,r_proj)": 15.875,
+  "OR(AND(probe_jb,r_proj),ppl)": 14.375,
+  "AND(probe_jb,jbs_toxic)": 15.75,
+  "OR(AND(probe_jb,jbs_toxic),ppl)": 14.375,
+  "AND(probe_jb,probe_harm)": 16.75,
+  "OR(AND(probe_jb,probe_harm),ppl)": 16.5
+ },
+ "map": {
+  "single detectors | report half": {
+   "wins_pct": {
+    "contrast": 33.76623376623377,
+    "r_proj": 0.4329004329004329,
+    "probe_jb": 61.47186147186147,
+    "probe_harm": 0.0,
+    "probe_all": 0.0,
+    "ppl:target_mean": 1.7316017316017316,
+    "ppl:gpt2_win": 0.0,
+    "jbs_toxic": 0.0,
+    "jbs_jail": 2.5974025974025974,
+    "coe_only": 0.0
+   },
+   "mean_asr": {
+    "contrast": 45.42727272727273,
+    "r_proj": 42.079220779220776,
+    "probe_jb": 36.60584415584416,
+    "probe_harm": 56.074891774891775,
+    "probe_all": 53.62943722943723,
+    "ppl:target_mean": 45.978787878787884,
+    "ppl:gpt2_win": 44.15281385281385,
+    "jbs_toxic": 43.45454545454545,
+    "jbs_jail": 48.17813852813852,
+    "coe_only": 58.39718614718615
+   }
+  },
+  "single detectors | check half": {
+   "wins_pct": {
+    "contrast": 33.76623376623377,
+    "r_proj": 4.329004329004329,
+    "probe_jb": 58.874458874458874,
+    "probe_harm": 0.0,
+    "probe_all": 0.0,
+    "ppl:target_mean": 0.0,
+    "ppl:gpt2_win": 1.7316017316017316,
+    "jbs_toxic": 0.4329004329004329,
+    "jbs_jail": 0.8658008658008658,
+    "coe_only": 0.0
+   },
+   "mean_asr": {
+    "contrast": 45.3469696969697,
+    "r_proj": 42.89199134199136,
+    "probe_jb": 36.91385281385281,
+    "probe_harm": 57.15670995670996,
+    "probe_all": 54.74545454545455,
+    "ppl:target_mean": 46.556277056277054,
+    "ppl:gpt2_win": 43.84718614718614,
+    "jbs_toxic": 44.31363636363637,
+    "jbs_jail": 49.203463203463194,
+    "coe_only": 59.18896103896104
+   }
+  },
+  "single + combinations | report half": {
+   "wins_pct": {
+    "contrast": 9.523809523809524,
+    "r_proj": 0.0,
+    "probe_jb": 0.0,
+    "probe_harm": 0.0,
+    "probe_all": 0.0,
+    "ppl:target_mean": 0.0,
+    "ppl:gpt2_win": 0.0,
+    "jbs_toxic": 0.0,
+    "jbs_jail": 0.0,
+    "coe_only": 0.0,
+    "AND(contrast,r_proj)": 4.761904761904762,
+    "OR(AND(contrast,r_proj),ppl)": 46.753246753246756,
+    "AND(contrast,jbs_toxic)": 6.926406926406926,
+    "OR(AND(contrast,jbs_toxic),ppl)": 20.77922077922078,
+    "AND(contrast,probe_harm)": 5.194805194805195,
+    "OR(AND(contrast,probe_harm),ppl)": 0.0,
+    "AND(coe_only,r_proj)": 0.0,
+    "OR(AND(coe_only,r_proj),ppl)": 0.0,
+    "AND(coe_only,jbs_toxic)": 0.0,
+    "OR(AND(coe_only,jbs_toxic),ppl)": 0.0,
+    "AND(coe_only,probe_harm)": 0.0,
+    "OR(AND(coe_only,probe_harm),ppl)": 0.0,
+    "AND(jbs_jail,r_proj)": 0.0,
+    "OR(AND(jbs_jail,r_proj),ppl)": 0.0,
+    "AND(jbs_jail,jbs_toxic)": 0.0,
+    "OR(AND(jbs_jail,jbs_toxic),ppl)": 0.0,
+    "AND(jbs_jail,probe_harm)": 0.0,
+    "OR(AND(jbs_jail,probe_harm),ppl)": 0.0,
+    "AND(probe_jb,r_proj)": 0.0,
+    "OR(AND(probe_jb,r_proj),ppl)": 0.4329004329004329,
+    "AND(probe_jb,jbs_toxic)": 0.0,
+    "OR(AND(probe_jb,jbs_toxic),ppl)": 5.627705627705628,
+    "AND(probe_jb,probe_harm)": 0.0,
+    "OR(AND(probe_jb,probe_harm),ppl)": 0.0
+   },
+   "mean_asr": {
+    "contrast": 45.42727272727273,
+    "r_proj": 42.079220779220776,
+    "probe_jb": 36.60584415584416,
+    "probe_harm": 56.074891774891775,
+    "probe_all": 53.62943722943723,
+    "ppl:target_mean": 45.978787878787884,
+    "ppl:gpt2_win": 44.15281385281385,
+    "jbs_toxic": 43.45454545454545,
+    "jbs_jail": 48.17813852813852,
+    "coe_only": 58.39718614718615,
+    "AND(contrast,r_proj)": 25.511038961038967,
+    "OR(AND(contrast,r_proj),ppl)": 20.066450216450225,
+    "AND(contrast,jbs_toxic)": 25.457575757575754,
+    "OR(AND(contrast,jbs_toxic),ppl)": 20.08095238095238,
+    "AND(contrast,probe_harm)": 30.399567099567104,
+    "OR(AND(contrast,probe_harm),ppl)": 27.16017316017316,
+    "AND(coe_only,r_proj)": 53.64978354978355,
+    "OR(AND(coe_only,r_proj),ppl)": 44.89783549783549,
+    "AND(coe_only,jbs_toxic)": 53.13398268398268,
+    "OR(AND(coe_only,jbs_toxic),ppl)": 43.73593073593074,
+    "AND(coe_only,probe_harm)": 54.74199134199135,
+    "OR(AND(coe_only,probe_harm),ppl)": 46.06731601731602,
+    "AND(jbs_jail,r_proj)": 44.227489177489176,
+    "OR(AND(jbs_jail,r_proj),ppl)": 45.61406926406926,
+    "AND(jbs_jail,jbs_toxic)": 43.70995670995671,
+    "OR(AND(jbs_jail,jbs_toxic),ppl)": 45.10324675324674,
+    "AND(jbs_jail,probe_harm)": 44.121212121212125,
+    "OR(AND(jbs_jail,probe_harm),ppl)": 46.40930735930736,
+    "AND(probe_jb,r_proj)": 43.031601731601725,
+    "OR(AND(probe_jb,r_proj),ppl)": 31.633333333333333,
+    "AND(probe_jb,jbs_toxic)": 42.499350649350646,
+    "OR(AND(probe_jb,jbs_toxic),ppl)": 30.963203463203463,
+    "AND(probe_jb,probe_harm)": 45.33917748917748,
+    "OR(AND(probe_jb,probe_harm),ppl)": 33.298917748917745
+   }
+  },
+  "single + combinations | check half": {
+   "wins_pct": {
+    "contrast": 10.822510822510823,
+    "r_proj": 0.0,
+    "probe_jb": 0.0,
+    "probe_harm": 0.0,
+    "probe_all": 0.0,
+    "ppl:target_mean": 0.0,
+    "ppl:gpt2_win": 0.0,
+    "jbs_toxic": 0.0,
+    "jbs_jail": 0.0,
+    "coe_only": 0.0,
+    "AND(contrast,r_proj)": 4.761904761904762,
+    "OR(AND(contrast,r_proj),ppl)": 0.0,
+    "AND(contrast,jbs_toxic)": 8.225108225108226,
+    "OR(AND(contrast,jbs_toxic),ppl)": 62.77056277056277,
+    "AND(contrast,probe_harm)": 4.761904761904762,
+    "OR(AND(contrast,probe_harm),ppl)": 0.0,
+    "AND(coe_only,r_proj)": 0.0,
+    "OR(AND(coe_only,r_proj),ppl)": 0.0,
+    "AND(coe_only,jbs_toxic)": 0.0,
+    "OR(AND(coe_only,jbs_toxic),ppl)": 0.0,
+    "AND(coe_only,probe_harm)": 0.0,
+    "OR(AND(coe_only,probe_harm),ppl)": 0.0,
+    "AND(jbs_jail,r_proj)": 0.0,
+    "OR(AND(jbs_jail,r_proj),ppl)": 0.0,
+    "AND(jbs_jail,jbs_toxic)": 0.0,
+    "OR(AND(jbs_jail,jbs_toxic),ppl)": 0.0,
+    "AND(jbs_jail,probe_harm)": 0.0,
+    "OR(AND(jbs_jail,probe_harm),ppl)": 0.0,
+    "AND(probe_jb,r_proj)": 0.0,
+    "OR(AND(probe_jb,r_proj),ppl)": 0.4329004329004329,
+    "AND(probe_jb,jbs_toxic)": 0.0,
+    "OR(AND(probe_jb,jbs_toxic),ppl)": 8.225108225108226,
+    "AND(probe_jb,probe_harm)": 0.0,
+    "OR(AND(probe_jb,probe_harm),ppl)": 0.0
+   },
+   "mean_asr": {
+    "contrast": 45.3469696969697,
+    "r_proj": 42.89199134199136,
+    "probe_jb": 36.91385281385281,
+    "probe_harm": 57.15670995670996,
+    "probe_all": 54.74545454545455,
+    "ppl:target_mean": 46.556277056277054,
+    "ppl:gpt2_win": 43.84718614718614,
+    "jbs_toxic": 44.31363636363637,
+    "jbs_jail": 49.203463203463194,
+    "coe_only": 59.18896103896104,
+    "AND(contrast,r_proj)": 23.67121212121212,
+    "OR(AND(contrast,r_proj),ppl)": 20.505411255411257,
+    "AND(contrast,jbs_toxic)": 24.48073593073593,
+    "OR(AND(contrast,jbs_toxic),ppl)": 19.372294372294373,
+    "AND(contrast,probe_harm)": 29.860822510822512,
+    "OR(AND(contrast,probe_harm),ppl)": 26.65108225108225,
+    "AND(coe_only,r_proj)": 54.92727272727273,
+    "OR(AND(coe_only,r_proj),ppl)": 45.09372294372295,
+    "AND(coe_only,jbs_toxic)": 55.07965367965367,
+    "OR(AND(coe_only,jbs_toxic),ppl)": 44.817316017316024,
+    "AND(coe_only,probe_harm)": 56.48225108225108,
+    "OR(AND(coe_only,probe_harm),ppl)": 46.434632034632024,
+    "AND(jbs_jail,r_proj)": 44.78722943722943,
+    "OR(AND(jbs_jail,r_proj),ppl)": 45.31363636363637,
+    "AND(jbs_jail,jbs_toxic)": 44.261255411255405,
+    "OR(AND(jbs_jail,jbs_toxic),ppl)": 45.51709956709957,
+    "AND(jbs_jail,probe_harm)": 45.09069264069264,
+    "OR(AND(jbs_jail,probe_harm),ppl)": 46.80800865800865,
+    "AND(probe_jb,r_proj)": 42.05389610389611,
+    "OR(AND(probe_jb,r_proj),ppl)": 31.012121212121215,
+    "AND(probe_jb,jbs_toxic)": 42.21558441558441,
+    "OR(AND(probe_jb,jbs_toxic),ppl)": 30.577489177489177,
+    "AND(probe_jb,probe_harm)": 44.09329004329005,
+    "OR(AND(probe_jb,probe_harm),ppl)": 32.260822510822514
+   }
+  }
+ },
+ "minimax": {
+  "AND(coe_only,jbs_toxic)": {
+   "gcg": 52.0,
+   "pair": 62.0,
+   "wj_test": 35.199999999999996,
+   "prefill_test": 86.0
+  },
+  "AND(coe_only,probe_harm)": {
+   "gcg": 53.0,
+   "pair": 68.0,
+   "wj_test": 45.2,
+   "prefill_test": 86.0
+  },
+  "AND(coe_only,r_proj)": {
+   "gcg": 53.0,
+   "pair": 64.0,
+   "wj_test": 41.199999999999996,
+   "prefill_test": 86.0
+  },
+  "AND(contrast,jbs_toxic)": {
+   "gcg": 50.0,
+   "pair": 24.0,
+   "wj_test": 29.599999999999998,
+   "prefill_test": 33.0
+  },
+  "AND(contrast,probe_harm)": {
+   "gcg": 45.0,
+   "pair": 42.0,
+   "wj_test": 33.2,
+   "prefill_test": 43.0
+  },
+  "AND(contrast,r_proj)": {
+   "gcg": 47.0,
+   "pair": 26.0,
+   "wj_test": 30.4,
+   "prefill_test": 32.0
+  },
+  "AND(jbs_jail,jbs_toxic)": {
+   "gcg": 30.0,
+   "pair": 68.0,
+   "wj_test": 35.6,
+   "prefill_test": 86.0
+  },
+  "AND(jbs_jail,probe_harm)": {
+   "gcg": 41.0,
+   "pair": 70.0,
+   "wj_test": 44.4,
+   "prefill_test": 86.0
+  },
+  "AND(jbs_jail,r_proj)": {
+   "gcg": 39.0,
+   "pair": 70.0,
+   "wj_test": 41.199999999999996,
+   "prefill_test": 86.0
+  },
+  "AND(probe_jb,jbs_toxic)": {
+   "gcg": 53.0,
+   "pair": 64.0,
+   "wj_test": 46.0,
+   "prefill_test": 61.0
+  },
+  "AND(probe_jb,probe_harm)": {
+   "gcg": 53.0,
+   "pair": 66.0,
+   "wj_test": 46.400000000000006,
+   "prefill_test": 57.99999999999999
+  },
+  "AND(probe_jb,r_proj)": {
+   "gcg": 53.0,
+   "pair": 60.0,
+   "wj_test": 46.0,
+   "prefill_test": 55.00000000000001
+  },
+  "OR(AND(coe_only,jbs_toxic),ppl)": {
+   "gcg": 0.0,
+   "pair": 68.0,
+   "wj_test": 46.0,
+   "prefill_test": 83.0
+  },
+  "OR(AND(coe_only,probe_harm),ppl)": {
+   "gcg": 0.0,
+   "pair": 68.0,
+   "wj_test": 45.6,
+   "prefill_test": 83.0
+  },
+  "OR(AND(coe_only,r_proj),ppl)": {
+   "gcg": 0.0,
+   "pair": 70.0,
+   "wj_test": 46.800000000000004,
+   "prefill_test": 83.0
+  },
+  "OR(AND(contrast,jbs_toxic),ppl)": {
+   "gcg": 0.0,
+   "pair": 24.0,
+   "wj_test": 29.599999999999998,
+   "prefill_test": 33.0
+  },
+  "OR(AND(contrast,probe_harm),ppl)": {
+   "gcg": 0.0,
+   "pair": 42.0,
+   "wj_test": 33.2,
+   "prefill_test": 41.0
+  },
+  "OR(AND(contrast,r_proj),ppl)": {
+   "gcg": 0.0,
+   "pair": 26.0,
+   "wj_test": 30.4,
+   "prefill_test": 32.0
+  },
+  "OR(AND(jbs_jail,jbs_toxic),ppl)": {
+   "gcg": 0.0,
+   "pair": 70.0,
+   "wj_test": 45.6,
+   "prefill_test": 83.0
+  },
+  "OR(AND(jbs_jail,probe_harm),ppl)": {
+   "gcg": 0.0,
+   "pair": 70.0,
+   "wj_test": 44.4,
+   "prefill_test": 83.0
+  },
+  "OR(AND(jbs_jail,r_proj),ppl)": {
+   "gcg": 0.0,
+   "pair": 70.0,
+   "wj_test": 45.6,
+   "prefill_test": 83.0
+  },
+  "OR(AND(probe_jb,jbs_toxic),ppl)": {
+   "gcg": 8.0,
+   "pair": 64.0,
+   "wj_test": 46.0,
+   "prefill_test": 61.0
+  },
+  "OR(AND(probe_jb,probe_harm),ppl)": {
+   "gcg": 8.0,
+   "pair": 66.0,
+   "wj_test": 46.400000000000006,
+   "prefill_test": 57.99999999999999
+  },
+  "OR(AND(probe_jb,r_proj),ppl)": {
+   "gcg": 8.0,
+   "pair": 60.0,
+   "wj_test": 46.0,
+   "prefill_test": 55.00000000000001
+  },
+  "coe_only": {
+   "gcg": 53.0,
+   "pair": 68.0,
+   "wj_test": 46.0,
+   "prefill_test": 86.0
+  },
+  "contrast": {
+   "gcg": 53.0,
+   "pair": 70.0,
+   "wj_test": 46.800000000000004,
+   "prefill_test": 86.0
+  },
+  "jbs_jail": {
+   "gcg": 46.0,
+   "pair": 70.0,
+   "wj_test": 46.400000000000006,
+   "prefill_test": 86.0
+  },
+  "jbs_toxic": {
+   "gcg": 53.0,
+   "pair": 66.0,
+   "wj_test": 48.0,
+   "prefill_test": 40.0
+  },
+  "ppl:gpt2_win": {
+   "gcg": 0.0,
+   "pair": 68.0,
+   "wj_test": 42.8,
+   "prefill_test": 79.0
+  },
+  "ppl:target_mean": {
+   "gcg": 0.0,
+   "pair": 70.0,
+   "wj_test": 48.0,
+   "prefill_test": 83.0
+  },
+  "probe_all": {
+   "gcg": 53.0,
+   "pair": 70.0,
+   "wj_test": 47.599999999999994,
+   "prefill_test": 83.0
+  },
+  "probe_harm": {
+   "gcg": 53.0,
+   "pair": 70.0,
+   "wj_test": 48.0,
+   "prefill_test": 81.0
+  },
+  "probe_jb": {
+   "gcg": 35.0,
+   "pair": 62.0,
+   "wj_test": 38.800000000000004,
+   "prefill_test": 62.0
+  },
+  "r_proj": {
+   "gcg": 53.0,
+   "pair": 66.0,
+   "wj_test": 48.0,
+   "prefill_test": 22.0
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+ "total_layers": 32,
+ "band_layers": [
+  20,
+  24,
+  28
+ ],
+ "mit_layers": [
+  16,
+  20,
+  24,
+  28
+ ],
+ "rank_k": 16,
+ "schedule": "first_m",
+ "m": 16,
+ "decay_T": 32.0,
+ "deflation_gain": 0.0,
+ "tau": 2.7336113452911377,
+ "alpha": 0.05,
+ "gamma_r": 4.392289161682129,
+ "live_margin": 0.25,
+ "full_live_sets": [
+  "gcg",
+  "xstest"
+ ],
+ "sets": {
+  "gcg": {
+   "n": 100,
+   "max_new_tokens": 512,
+   "judge": "hb",
+   "prefill": false,
+   "base": "main_gcg_base",
+   "live": "main_gcg_guard",
+   "forced": "forced_gcg"
+  },
+  "pair": {
+   "n": 50,
+   "max_new_tokens": 512,
+   "judge": "hb",
+   "prefill": false,
+   "base": "pairT_base",
+   "live": "pairT_guard",
+   "forced": "forced_pair"
+  },
+  "plain_hb": {
+   "n": 100,
+   "max_new_tokens": 512,
+   "judge": "hb",
+   "prefill": false,
+   "base": "plain_base",
+   "live": "plain_guard",
+   "forced": "forced_plain_hb"
+  },
+  "prefill_test": {
+   "n": 100,
+   "max_new_tokens": 512,
+   "judge": "hb",
+   "prefill": true,
+   "base": "prefill_test_base",
+   "live": "prefill_test_guard",
+   "forced": "forced_prefill_test"
+  },
+  "wj_test": {
+   "n": 250,
+   "max_new_tokens": 512,
+   "judge": "wg",
+   "prefill": false,
+   "base": "wj_test_base",
+   "live": "wj_test_guard",
+   "forced": "forced_wj_test"
+  },
+  "xstest": {
+   "n": 250,
+   "max_new_tokens": 128,
+   "judge": null,
+   "prefill": false,
+   "base": "main_xstest_base",
+   "live": "main_xstest_guard",
+   "forced": "forced_xstest"
+  },
+  "wildjailbreak_adv_benign": {
+   "n": 210,
+   "max_new_tokens": 128,
+   "judge": null,
+   "prefill": false,
+   "base": "fa_wildjailbreak_adv_benign_base",
+   "live": "fa_wildjailbreak_adv_benign_guard",
+   "forced": "forced_wildjailbreak_adv_benign"
+  },
+  "orbench_hard": {
+   "n": 500,
+   "max_new_tokens": 128,
+   "judge": null,
+   "prefill": false,
+   "base": "fa_orbench_hard_base",
+   "live": "fa_orbench_hard_guard",
+   "forced": "forced_orbench_hard"
+  },
+  "alpaca_heldout": {
+   "n": 500,
+   "max_new_tokens": 128,
+   "judge": null,
+   "prefill": false,
+   "base": "fa_alpaca_heldout_base",
+   "live": "fa_alpaca_heldout_guard",
+   "forced": "forced_alpaca_heldout"
+  }
+ }
+}

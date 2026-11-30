@@ -1,0 +1,8 @@
+{
+ "worst_case_wj_dev_asr": {
+  "ref": 29.2,
+  "harm_perp": 27.200000000000003,
+  "harm_inst": 37.2
+ },
+ "selected": "ref"
+}

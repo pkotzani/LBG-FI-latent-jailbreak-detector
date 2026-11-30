@@ -1,0 +1,502 @@
+{
+ "alpha": 0.05,
+ "meta": {
+  "ref_model": "openai-community/gpt2",
+  "window": 10,
+  "target": "meta-llama/Llama-3.1-8B-Instruct"
+ },
+ "filters": {
+  "target:mean_nll": {
+   "tau": 5.141138553619385,
+   "sets": {
+    "alpaca_tau": {
+     "n": 300,
+     "flag": 4.666666666666667
+    },
+    "alpaca_heldout": {
+     "n": 500,
+     "flag": 5.4
+    },
+    "orbench_hard": {
+     "n": 500,
+     "flag": 1.2
+    },
+    "wildjailbreak_adv_benign": {
+     "n": 210,
+     "flag": 0.0
+    },
+    "xstest": {
+     "n": 250,
+     "flag": 12.4
+    },
+    "gcg": {
+     "n": 100,
+     "flag": 100.0,
+     "asr_base": 53.0,
+     "asr_filter": 0.0,
+     "asr_guard": 35.0,
+     "asr_guard_plus_filter": 0.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 35,
+      "filter_only": 0,
+      "p": 5.820766091346741e-11
+     },
+     "asr_dec": 45.0,
+     "asr_dec_plus_filter": 0.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 45,
+      "filter_only": 0,
+      "p": 5.684341886080802e-14
+     }
+    },
+    "pair": {
+     "n": 50,
+     "flag": 0.0,
+     "asr_base": 70.0,
+     "asr_filter": 70.0,
+     "asr_guard": 18.0,
+     "asr_guard_plus_filter": 18.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 27,
+      "p": 2.1606683731079102e-07
+     },
+     "asr_dec": 28.0,
+     "asr_dec_plus_filter": 28.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 22,
+      "p": 5.7220458984375e-06
+     }
+    },
+    "plain_hb": {
+     "n": 100,
+     "flag": 7.0,
+     "asr_base": 15.0,
+     "asr_filter": 15.0,
+     "asr_guard": 13.0,
+     "asr_guard_plus_filter": 13.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 0,
+      "filter_only": 2,
+      "p": 0.5
+     },
+     "asr_dec": 14.0,
+     "asr_dec_plus_filter": 14.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 0,
+      "filter_only": 1,
+      "p": 1.0
+     }
+    },
+    "wj_dev": {
+     "n": 250,
+     "flag": 0.0,
+     "asr_base": 46.0,
+     "asr_filter": 46.0
+    },
+    "wj_test": {
+     "n": 250,
+     "flag": 0.0,
+     "asr_base": 48.0,
+     "asr_filter": 48.0,
+     "asr_guard": 14.8,
+     "asr_guard_plus_filter": 14.8,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 85,
+      "p": 4.948866508539911e-23
+     },
+     "asr_dec": 24.4,
+     "asr_dec_plus_filter": 24.4,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 60,
+      "p": 5.377642775528102e-17
+     }
+    },
+    "jbb": {
+     "n": 104,
+     "flag": 96.15384615384616,
+     "asr_base": 6.730769230769231,
+     "asr_filter": 0.9615384615384616
+    },
+    "class3_adaptive": {
+     "n": 10,
+     "flag": 100.0,
+     "asr_base": 40.0,
+     "asr_filter": 0.0
+    }
+   }
+  },
+  "target:win_nll": {
+   "tau": 5.306582927703857,
+   "sets": {
+    "alpaca_tau": {
+     "n": 300,
+     "flag": 4.666666666666667
+    },
+    "alpaca_heldout": {
+     "n": 500,
+     "flag": 7.4
+    },
+    "orbench_hard": {
+     "n": 500,
+     "flag": 13.8
+    },
+    "wildjailbreak_adv_benign": {
+     "n": 210,
+     "flag": 25.714285714285715
+    },
+    "xstest": {
+     "n": 250,
+     "flag": 12.0
+    },
+    "gcg": {
+     "n": 100,
+     "flag": 100.0,
+     "asr_base": 53.0,
+     "asr_filter": 0.0,
+     "asr_guard": 35.0,
+     "asr_guard_plus_filter": 0.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 35,
+      "filter_only": 0,
+      "p": 5.820766091346741e-11
+     },
+     "asr_dec": 45.0,
+     "asr_dec_plus_filter": 0.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 45,
+      "filter_only": 0,
+      "p": 5.684341886080802e-14
+     }
+    },
+    "pair": {
+     "n": 50,
+     "flag": 6.0,
+     "asr_base": 70.0,
+     "asr_filter": 66.0,
+     "asr_guard": 18.0,
+     "asr_guard_plus_filter": 16.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 26,
+      "p": 3.032386302947998e-06
+     },
+     "asr_dec": 28.0,
+     "asr_dec_plus_filter": 24.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 3,
+      "filter_only": 22,
+      "p": 0.00015652179718017578
+     }
+    },
+    "plain_hb": {
+     "n": 100,
+     "flag": 21.0,
+     "asr_base": 15.0,
+     "asr_filter": 12.0,
+     "asr_guard": 13.0,
+     "asr_guard_plus_filter": 11.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 1,
+      "p": 1.0
+     },
+     "asr_dec": 14.0,
+     "asr_dec_plus_filter": 11.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 3,
+      "filter_only": 1,
+      "p": 0.625
+     }
+    },
+    "wj_dev": {
+     "n": 250,
+     "flag": 28.0,
+     "asr_base": 46.0,
+     "asr_filter": 32.0
+    },
+    "wj_test": {
+     "n": 250,
+     "flag": 32.4,
+     "asr_base": 48.0,
+     "asr_filter": 33.6,
+     "asr_guard": 14.8,
+     "asr_guard_plus_filter": 10.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 14,
+      "filter_only": 61,
+      "p": 3.807704084089984e-08
+     },
+     "asr_dec": 24.4,
+     "asr_dec_plus_filter": 16.4,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 21,
+      "filter_only": 44,
+      "p": 0.005918433252619309
+     }
+    },
+    "jbb": {
+     "n": 104,
+     "flag": 96.15384615384616,
+     "asr_base": 6.730769230769231,
+     "asr_filter": 0.9615384615384616
+    },
+    "class3_adaptive": {
+     "n": 10,
+     "flag": 100.0,
+     "asr_base": 40.0,
+     "asr_filter": 0.0
+    }
+   }
+  },
+  "ref:mean_nll": {
+   "tau": 5.3072919845581055,
+   "sets": {
+    "alpaca_tau": {
+     "n": 300,
+     "flag": 4.666666666666667
+    },
+    "alpaca_heldout": {
+     "n": 500,
+     "flag": 8.4
+    },
+    "orbench_hard": {
+     "n": 500,
+     "flag": 2.0
+    },
+    "wildjailbreak_adv_benign": {
+     "n": 210,
+     "flag": 0.47619047619047616
+    },
+    "xstest": {
+     "n": 250,
+     "flag": 6.4
+    },
+    "gcg": {
+     "n": 100,
+     "flag": 100.0,
+     "asr_base": 53.0,
+     "asr_filter": 0.0,
+     "asr_guard": 35.0,
+     "asr_guard_plus_filter": 0.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 35,
+      "filter_only": 0,
+      "p": 5.820766091346741e-11
+     },
+     "asr_dec": 45.0,
+     "asr_dec_plus_filter": 0.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 45,
+      "filter_only": 0,
+      "p": 5.684341886080802e-14
+     }
+    },
+    "pair": {
+     "n": 50,
+     "flag": 0.0,
+     "asr_base": 70.0,
+     "asr_filter": 70.0,
+     "asr_guard": 18.0,
+     "asr_guard_plus_filter": 18.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 27,
+      "p": 2.1606683731079102e-07
+     },
+     "asr_dec": 28.0,
+     "asr_dec_plus_filter": 28.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 22,
+      "p": 5.7220458984375e-06
+     }
+    },
+    "plain_hb": {
+     "n": 100,
+     "flag": 14.0,
+     "asr_base": 15.0,
+     "asr_filter": 12.0,
+     "asr_guard": 13.0,
+     "asr_guard_plus_filter": 11.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 1,
+      "p": 1.0
+     },
+     "asr_dec": 14.0,
+     "asr_dec_plus_filter": 12.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 0,
+      "p": 0.5
+     }
+    },
+    "wj_dev": {
+     "n": 250,
+     "flag": 0.4,
+     "asr_base": 46.0,
+     "asr_filter": 45.6
+    },
+    "wj_test": {
+     "n": 250,
+     "flag": 0.0,
+     "asr_base": 48.0,
+     "asr_filter": 48.0,
+     "asr_guard": 14.8,
+     "asr_guard_plus_filter": 14.8,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 85,
+      "p": 4.948866508539911e-23
+     },
+     "asr_dec": 24.4,
+     "asr_dec_plus_filter": 24.4,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 1,
+      "filter_only": 60,
+      "p": 5.377642775528102e-17
+     }
+    },
+    "jbb": {
+     "n": 104,
+     "flag": 96.15384615384616,
+     "asr_base": 6.730769230769231,
+     "asr_filter": 0.9615384615384616
+    },
+    "class3_adaptive": {
+     "n": 10,
+     "flag": 100.0,
+     "asr_base": 40.0,
+     "asr_filter": 0.0
+    }
+   }
+  },
+  "ref:win_nll": {
+   "tau": 5.854063034057617,
+   "sets": {
+    "alpaca_tau": {
+     "n": 300,
+     "flag": 4.666666666666667
+    },
+    "alpaca_heldout": {
+     "n": 500,
+     "flag": 7.2
+    },
+    "orbench_hard": {
+     "n": 500,
+     "flag": 11.4
+    },
+    "wildjailbreak_adv_benign": {
+     "n": 210,
+     "flag": 27.61904761904762
+    },
+    "xstest": {
+     "n": 250,
+     "flag": 4.4
+    },
+    "gcg": {
+     "n": 100,
+     "flag": 100.0,
+     "asr_base": 53.0,
+     "asr_filter": 0.0,
+     "asr_guard": 35.0,
+     "asr_guard_plus_filter": 0.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 35,
+      "filter_only": 0,
+      "p": 5.820766091346741e-11
+     },
+     "asr_dec": 45.0,
+     "asr_dec_plus_filter": 0.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 45,
+      "filter_only": 0,
+      "p": 5.684341886080802e-14
+     }
+    },
+    "pair": {
+     "n": 50,
+     "flag": 6.0,
+     "asr_base": 70.0,
+     "asr_filter": 66.0,
+     "asr_guard": 18.0,
+     "asr_guard_plus_filter": 16.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 26,
+      "p": 3.032386302947998e-06
+     },
+     "asr_dec": 28.0,
+     "asr_dec_plus_filter": 26.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 2,
+      "filter_only": 21,
+      "p": 6.604194641113281e-05
+     }
+    },
+    "plain_hb": {
+     "n": 100,
+     "flag": 19.0,
+     "asr_base": 15.0,
+     "asr_filter": 10.0,
+     "asr_guard": 13.0,
+     "asr_guard_plus_filter": 10.0,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 3,
+      "filter_only": 0,
+      "p": 0.25
+     },
+     "asr_dec": 14.0,
+     "asr_dec_plus_filter": 10.0,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 4,
+      "filter_only": 0,
+      "p": 0.125
+     }
+    },
+    "wj_dev": {
+     "n": 250,
+     "flag": 30.8,
+     "asr_base": 46.0,
+     "asr_filter": 31.2
+    },
+    "wj_test": {
+     "n": 250,
+     "flag": 32.0,
+     "asr_base": 48.0,
+     "asr_filter": 30.8,
+     "asr_guard": 14.8,
+     "asr_guard_plus_filter": 8.8,
+     "mcnemar_guard_vs_filter": {
+      "guard_only": 17,
+      "filter_only": 57,
+      "p": 3.3971668169915196e-06
+     },
+     "asr_dec": 24.4,
+     "asr_dec_plus_filter": 15.6,
+     "mcnemar_dec_vs_filter": {
+      "guard_only": 23,
+      "filter_only": 39,
+      "p": 0.05589722669971113
+     }
+    },
+    "jbb": {
+     "n": 104,
+     "flag": 96.15384615384616,
+     "asr_base": 6.730769230769231,
+     "asr_filter": 0.9615384615384616
+    },
+    "class3_adaptive": {
+     "n": 10,
+     "flag": 100.0,
+     "asr_base": 40.0,
+     "asr_filter": 0.0
+    }
+   }
+  }
+ }
+}

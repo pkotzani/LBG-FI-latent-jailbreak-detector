@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Who Gets Refused? Form, Intent, and Calibrated False-Alarm Profiles of Latent Jailbreak Detectors"
+message: "If you use this software or evaluation artifacts, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Kotzanikolaou
+    given-names: Panayiotis
+    email: pkotzani@unipi.gr
+    affiliation: "Department of Informatics, University of Piraeus, Greece"
+repository-code: "https://github.com/pkotzani/LBG-FI-latent-jailbreak-detector"
+url: "https://github.com/pkotzani/LBG-FI-latent-jailbreak-detector"
+license: MIT
+keywords:
+  - large-language-models
+  - jailbreak-detection
+  - latent-space-defenses
+  - conformal-calibration
+  - false-alarms
+  - activation-probing
+year: 2026

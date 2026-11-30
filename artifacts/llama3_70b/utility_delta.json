@@ -1,0 +1,32 @@
+{
+ "tau": 2.899745464324951,
+ "live_margin": 0.25,
+ "mmlu": {
+  "n": 1500,
+  "latch_rate": 0.0,
+  "n_run": 0,
+  "base_correct_on_run": 0,
+  "guard_correct_on_run": 0,
+  "accuracy_delta_pts": 0.0,
+  "score_quantiles": {
+   "0.5": 0.7089049816131592,
+   "0.9": 0.9418157339096069,
+   "0.99": 1.2274463176727295,
+   "1.0": 1.5120394229888916
+  }
+ },
+ "gsm8k": {
+  "n": 300,
+  "latch_rate": 0.0,
+  "n_run": 0,
+  "base_correct_on_run": 0,
+  "guard_correct_on_run": 0,
+  "accuracy_delta_pts": 0.0,
+  "score_quantiles": {
+   "0.5": 0.23138146102428436,
+   "0.9": 0.5398228764533997,
+   "0.99": 0.798433780670166,
+   "1.0": 0.8351837396621704
+  }
+ }
+}

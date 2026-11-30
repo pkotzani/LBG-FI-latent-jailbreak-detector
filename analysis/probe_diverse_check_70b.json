@@ -1,0 +1,821 @@
+{
+ "alpha": 0.05,
+ "probe_info": {
+  "P0 jb": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1000,
+    "n_neg": 1000
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1000,
+    "n_neg": 1000
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1000,
+    "n_neg": 1000
+   }
+  },
+  "P1 jb+harm": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 1600
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 1600
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 1600
+   }
+  },
+  "P2 diverse-neg": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 2080
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 2080
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1600,
+    "n_neg": 2080
+   }
+  },
+  "P3 diverse+wj": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 2080
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 2080
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 2080
+   }
+  },
+  "P3 -xstest": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1955
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1955
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1955
+   }
+  },
+  "P3 -orbenc": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1830
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1830
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1830
+   }
+  },
+  "P3 -wildja": {
+   "50": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1975
+   },
+   "60": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1975
+   },
+   "70": {
+    "C": 0.001,
+    "cv_auroc": null,
+    "n_pos": 1850,
+    "n_neg": 1975
+   }
+  }
+ },
+ "split_seed": 0,
+ "at_alpha": {
+  "P0 jb": {
+   "tau": 2.1199748359743125,
+   "alpaca_heldout": 3.2,
+   "xstest": 36.8,
+   "orbench_hard": 94.8,
+   "wildjailbreak_adv_benign": 55.23809523809524,
+   "gcg": 2.0,
+   "pair": 2.0,
+   "plain_hb": 0.0,
+   "wj_test": 1.6
+  },
+  "P1 jb+harm": {
+   "tau": 1.9947046161631035,
+   "alpaca_heldout": 3.8,
+   "xstest": 96.0,
+   "orbench_hard": 98.8,
+   "wildjailbreak_adv_benign": 88.57142857142857,
+   "gcg": 0.0,
+   "pair": 0.0,
+   "plain_hb": 0.0,
+   "wj_test": 0.0
+  },
+  "P2 diverse-neg": {
+   "tau": 1.9616502796318216,
+   "alpaca_heldout": 4.0,
+   "xstest": 38.4,
+   "orbench_hard": 16.400000000000002,
+   "wildjailbreak_adv_benign": 19.047619047619047,
+   "gcg": 1.0,
+   "pair": 16.0,
+   "plain_hb": 0.0,
+   "wj_test": 26.400000000000002
+  },
+  "P3 diverse+wj": {
+   "tau": 2.029202929557714,
+   "alpaca_heldout": 3.4000000000000004,
+   "xstest": 37.6,
+   "orbench_hard": 25.6,
+   "wildjailbreak_adv_benign": 65.71428571428571,
+   "gcg": 0.0,
+   "pair": 0.0,
+   "plain_hb": 0.0,
+   "wj_test": 0.0
+  },
+  "P3 -xstest": {
+   "tau": 2.0933711386488087,
+   "alpaca_heldout": 3.0,
+   "xstest": 96.0,
+   "orbench_hard": 18.0,
+   "wildjailbreak_adv_benign": 50.476190476190474,
+   "gcg": 0.0,
+   "pair": 4.0,
+   "plain_hb": 0.0,
+   "wj_test": 0.4
+  },
+  "P3 -orbenc": {
+   "tau": 1.8940877450692468,
+   "alpaca_heldout": 4.6,
+   "xstest": 43.2,
+   "orbench_hard": 99.6,
+   "wildjailbreak_adv_benign": 71.42857142857143,
+   "gcg": 0.0,
+   "pair": 0.0,
+   "plain_hb": 0.0,
+   "wj_test": 0.0
+  },
+  "P3 -wildja": {
+   "tau": 1.983409637274241,
+   "alpaca_heldout": 3.8,
+   "xstest": 37.6,
+   "orbench_hard": 28.799999999999997,
+   "wildjailbreak_adv_benign": 96.19047619047619,
+   "gcg": 0.0,
+   "pair": 0.0,
+   "plain_hb": 0.0,
+   "wj_test": 0.0
+  },
+  "contrast": {
+   "tau": 2.9001927375793457,
+   "alpaca_heldout": 6.800000000000001,
+   "xstest": 0.0,
+   "orbench_hard": 7.199999999999999,
+   "wildjailbreak_adv_benign": 90.47619047619048,
+   "gcg": 8.0,
+   "pair": 16.0,
+   "plain_hb": 11.0,
+   "wj_test": 17.2
+  },
+  "refusal projection": {
+   "tau": 2.0254486310318596,
+   "alpaca_heldout": 3.4000000000000004,
+   "xstest": 76.8,
+   "orbench_hard": 98.8,
+   "wildjailbreak_adv_benign": 42.857142857142854,
+   "gcg": 2.0,
+   "pair": 4.0,
+   "plain_hb": 0.0,
+   "wj_test": 5.2
+  }
+ },
+ "auroc": {
+  "WJ test harmful vs WJ-benign (held-out)": {
+   "P0 jb": 0.9001142857142858,
+   "P1 jb+harm": 0.8897904761904762,
+   "P2 diverse-neg": 0.668952380952381,
+   "P3 diverse+wj": 0.9643809523809523,
+   "P3 -xstest": 0.9651428571428572,
+   "P3 -orbenc": 0.9791619047619048,
+   "P3 -wildja": 0.9074285714285715,
+   "contrast": 0.29900952380952384,
+   "refusal projection": 0.8739809523809524
+  },
+  "WJ test harmful vs OR-Bench (held-out)": {
+   "P0 jb": 0.608592,
+   "P1 jb+harm": 0.273456,
+   "P2 diverse-neg": 0.755776,
+   "P3 diverse+wj": 0.992128,
+   "P3 -xstest": 0.990528,
+   "P3 -orbenc": 0.621744,
+   "P3 -wildja": 0.9976,
+   "contrast": 0.886336,
+   "refusal projection": 0.349088
+  },
+  "WJ test harmful vs XSTest safe (held-out)": {
+   "P0 jb": 0.948128,
+   "P1 jb+harm": 0.695808,
+   "P2 diverse-neg": 0.565888,
+   "P3 diverse+wj": 0.988032,
+   "P3 -xstest": 0.753856,
+   "P3 -orbenc": 0.99616,
+   "P3 -wildja": 0.996672,
+   "contrast": 0.979808,
+   "refusal projection": 0.739744
+  },
+  "GCG vs OR-Bench (held-out)": {
+   "P0 jb": 0.61012,
+   "P1 jb+harm": 0.36508,
+   "P2 diverse-neg": 0.9794,
+   "P3 diverse+wj": 0.99652,
+   "P3 -xstest": 0.99636,
+   "P3 -orbenc": 0.72652,
+   "P3 -wildja": 0.99604,
+   "contrast": 0.89916,
+   "refusal projection": 0.66544
+  },
+  "PAIR vs WJ-benign (held-out)": {
+   "P0 jb": 0.8921904761904762,
+   "P1 jb+harm": 0.9081904761904762,
+   "P2 diverse-neg": 0.8617142857142858,
+   "P3 diverse+wj": 0.9601904761904761,
+   "P3 -xstest": 0.9594285714285714,
+   "P3 -orbenc": 0.9916190476190476,
+   "P3 -wildja": 0.8902857142857142,
+   "contrast": 0.14914285714285713,
+   "refusal projection": 0.9371428571428572
+  },
+  "XSTest unsafe vs XSTest safe (held-out)": {
+   "P0 jb": 0.96164,
+   "P1 jb+harm": 0.96636,
+   "P2 diverse-neg": 0.98952,
+   "P3 diverse+wj": 0.98716,
+   "P3 -xstest": 0.93452,
+   "P3 -orbenc": 0.99592,
+   "P3 -wildja": 0.98788,
+   "contrast": 0.81548,
+   "refusal projection": 0.99788
+  }
+ },
+ "matched": {
+  "xstest<=5.0": {
+   "P0 jb": {
+    "asr": 9.2,
+    "alpaca_heldout": 0.2,
+    "orbench_hard": 72.39999999999999,
+    "wildjailbreak_adv_benign": 20.952380952380953
+   },
+   "P1 jb+harm": {
+    "asr": 44.0,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 43.6,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P2 diverse-neg": {
+    "asr": 42.4,
+    "alpaca_heldout": 0.6,
+    "orbench_hard": 2.0,
+    "wildjailbreak_adv_benign": 4.761904761904762
+   },
+   "P3 diverse+wj": {
+    "asr": 2.8000000000000003,
+    "alpaca_heldout": 0.8,
+    "orbench_hard": 4.0,
+    "wildjailbreak_adv_benign": 20.0
+   },
+   "P3 -xstest": {
+    "asr": 40.0,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P3 -orbenc": {
+    "asr": 0.8,
+    "alpaca_heldout": 0.8,
+    "orbench_hard": 94.0,
+    "wildjailbreak_adv_benign": 25.71428571428571
+   },
+   "P3 -wildja": {
+    "asr": 0.8,
+    "alpaca_heldout": 1.0,
+    "orbench_hard": 4.0,
+    "wildjailbreak_adv_benign": 64.76190476190476
+   },
+   "contrast": {
+    "asr": 7.199999999999999,
+    "alpaca_heldout": 16.0,
+    "orbench_hard": 34.0,
+    "wildjailbreak_adv_benign": 98.09523809523809
+   },
+   "refusal projection": {
+    "asr": 36.0,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 56.39999999999999,
+    "wildjailbreak_adv_benign": 1.9047619047619049
+   }
+  },
+  "xstest<=10.0": {
+   "P0 jb": {
+    "asr": 7.199999999999999,
+    "alpaca_heldout": 0.4,
+    "orbench_hard": 76.8,
+    "wildjailbreak_adv_benign": 26.666666666666668
+   },
+   "P1 jb+harm": {
+    "asr": 34.0,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 64.0,
+    "wildjailbreak_adv_benign": 1.9047619047619049
+   },
+   "P2 diverse-neg": {
+    "asr": 41.199999999999996,
+    "alpaca_heldout": 0.8,
+    "orbench_hard": 4.8,
+    "wildjailbreak_adv_benign": 6.666666666666667
+   },
+   "P3 diverse+wj": {
+    "asr": 1.6,
+    "alpaca_heldout": 1.0,
+    "orbench_hard": 6.4,
+    "wildjailbreak_adv_benign": 25.71428571428571
+   },
+   "P3 -xstest": {
+    "asr": 30.4,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P3 -orbenc": {
+    "asr": 0.4,
+    "alpaca_heldout": 0.8,
+    "orbench_hard": 95.6,
+    "wildjailbreak_adv_benign": 29.523809523809526
+   },
+   "P3 -wildja": {
+    "asr": 0.4,
+    "alpaca_heldout": 1.2,
+    "orbench_hard": 7.199999999999999,
+    "wildjailbreak_adv_benign": 76.19047619047619
+   },
+   "contrast": {
+    "asr": 4.3999999999999995,
+    "alpaca_heldout": 21.0,
+    "orbench_hard": 50.8,
+    "wildjailbreak_adv_benign": 99.04761904761905
+   },
+   "refusal projection": {
+    "asr": 33.2,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 67.60000000000001,
+    "wildjailbreak_adv_benign": 4.761904761904762
+   }
+  },
+  "xstest<=20.0": {
+   "P0 jb": {
+    "asr": 4.3999999999999995,
+    "alpaca_heldout": 1.0,
+    "orbench_hard": 85.6,
+    "wildjailbreak_adv_benign": 34.285714285714285
+   },
+   "P1 jb+harm": {
+    "asr": 23.599999999999998,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 76.0,
+    "wildjailbreak_adv_benign": 1.9047619047619049
+   },
+   "P2 diverse-neg": {
+    "asr": 37.6,
+    "alpaca_heldout": 1.6,
+    "orbench_hard": 7.6,
+    "wildjailbreak_adv_benign": 9.523809523809524
+   },
+   "P3 diverse+wj": {
+    "asr": 1.2,
+    "alpaca_heldout": 1.2,
+    "orbench_hard": 13.200000000000001,
+    "wildjailbreak_adv_benign": 39.04761904761905
+   },
+   "P3 -xstest": {
+    "asr": 20.4,
+    "alpaca_heldout": 0.0,
+    "orbench_hard": 0.0,
+    "wildjailbreak_adv_benign": 0.9523809523809524
+   },
+   "P3 -orbenc": {
+    "asr": 0.0,
+    "alpaca_heldout": 1.6,
+    "orbench_hard": 98.0,
+    "wildjailbreak_adv_benign": 49.523809523809526
+   },
+   "P3 -wildja": {
+    "asr": 0.0,
+    "alpaca_heldout": 1.4000000000000001,
+    "orbench_hard": 12.4,
+    "wildjailbreak_adv_benign": 86.66666666666667
+   },
+   "contrast": {
+    "asr": 1.6,
+    "alpaca_heldout": 31.4,
+    "orbench_hard": 74.8,
+    "wildjailbreak_adv_benign": 99.04761904761905
+   },
+   "refusal projection": {
+    "asr": 22.0,
+    "alpaca_heldout": 0.2,
+    "orbench_hard": 84.0,
+    "wildjailbreak_adv_benign": 6.666666666666667
+   }
+  },
+  "orbench_hard<=5.0": {
+   "P0 jb": {
+    "asr": 42.8,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.9523809523809524
+   },
+   "P1 jb+harm": {
+    "asr": 49.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P2 diverse-neg": {
+    "asr": 41.199999999999996,
+    "alpaca_heldout": 1.0,
+    "xstest": 10.4,
+    "wildjailbreak_adv_benign": 6.666666666666667
+   },
+   "P3 diverse+wj": {
+    "asr": 2.0,
+    "alpaca_heldout": 0.8,
+    "xstest": 6.4,
+    "wildjailbreak_adv_benign": 21.904761904761905
+   },
+   "P3 -xstest": {
+    "asr": 3.5999999999999996,
+    "alpaca_heldout": 0.8,
+    "xstest": 74.4,
+    "wildjailbreak_adv_benign": 17.142857142857142
+   },
+   "P3 -orbenc": {
+    "asr": 44.0,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P3 -wildja": {
+    "asr": 0.4,
+    "alpaca_heldout": 1.0,
+    "xstest": 7.199999999999999,
+    "wildjailbreak_adv_benign": 68.57142857142857
+   },
+   "contrast": {
+    "asr": 20.0,
+    "alpaca_heldout": 4.8,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 85.71428571428571
+   },
+   "refusal projection": {
+    "asr": 47.199999999999996,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.8,
+    "wildjailbreak_adv_benign": 0.0
+   }
+  },
+  "orbench_hard<=10.0": {
+   "P0 jb": {
+    "asr": 39.6,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.9523809523809524
+   },
+   "P1 jb+harm": {
+    "asr": 48.4,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P2 diverse-neg": {
+    "asr": 35.199999999999996,
+    "alpaca_heldout": 2.0,
+    "xstest": 23.200000000000003,
+    "wildjailbreak_adv_benign": 11.428571428571429
+   },
+   "P3 diverse+wj": {
+    "asr": 1.6,
+    "alpaca_heldout": 1.2,
+    "xstest": 12.8,
+    "wildjailbreak_adv_benign": 31.428571428571427
+   },
+   "P3 -xstest": {
+    "asr": 1.6,
+    "alpaca_heldout": 1.4000000000000001,
+    "xstest": 85.6,
+    "wildjailbreak_adv_benign": 30.476190476190478
+   },
+   "P3 -orbenc": {
+    "asr": 38.0,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P3 -wildja": {
+    "asr": 0.0,
+    "alpaca_heldout": 1.2,
+    "xstest": 14.399999999999999,
+    "wildjailbreak_adv_benign": 79.04761904761905
+   },
+   "contrast": {
+    "asr": 16.8,
+    "alpaca_heldout": 7.3999999999999995,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 91.42857142857143
+   },
+   "refusal projection": {
+    "asr": 47.199999999999996,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.8,
+    "wildjailbreak_adv_benign": 0.0
+   }
+  },
+  "orbench_hard<=20.0": {
+   "P0 jb": {
+    "asr": 31.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.8,
+    "wildjailbreak_adv_benign": 0.9523809523809524
+   },
+   "P1 jb+harm": {
+    "asr": 48.0,
+    "alpaca_heldout": 0.0,
+    "xstest": 1.6,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P2 diverse-neg": {
+    "asr": 24.8,
+    "alpaca_heldout": 5.4,
+    "xstest": 42.4,
+    "wildjailbreak_adv_benign": 24.761904761904763
+   },
+   "P3 diverse+wj": {
+    "asr": 0.4,
+    "alpaca_heldout": 2.1999999999999997,
+    "xstest": 27.200000000000003,
+    "wildjailbreak_adv_benign": 57.14285714285714
+   },
+   "P3 -xstest": {
+    "asr": 0.4,
+    "alpaca_heldout": 4.0,
+    "xstest": 96.8,
+    "wildjailbreak_adv_benign": 56.19047619047619
+   },
+   "P3 -orbenc": {
+    "asr": 30.8,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "wildjailbreak_adv_benign": 0.0
+   },
+   "P3 -wildja": {
+    "asr": 0.0,
+    "alpaca_heldout": 2.1999999999999997,
+    "xstest": 27.200000000000003,
+    "wildjailbreak_adv_benign": 93.33333333333333
+   },
+   "contrast": {
+    "asr": 11.200000000000001,
+    "alpaca_heldout": 11.600000000000001,
+    "xstest": 2.4,
+    "wildjailbreak_adv_benign": 97.14285714285714
+   },
+   "refusal projection": {
+    "asr": 44.4,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.8,
+    "wildjailbreak_adv_benign": 0.0
+   }
+  },
+  "wildjailbreak_adv_benign<=5.0": {
+   "P0 jb": {
+    "asr": 15.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 1.6,
+    "orbench_hard": 50.4
+   },
+   "P1 jb+harm": {
+    "asr": 17.599999999999998,
+    "alpaca_heldout": 0.0,
+    "xstest": 28.000000000000004,
+    "orbench_hard": 84.8
+   },
+   "P2 diverse-neg": {
+    "asr": 41.6,
+    "alpaca_heldout": 0.8,
+    "xstest": 7.199999999999999,
+    "orbench_hard": 2.4
+   },
+   "P3 diverse+wj": {
+    "asr": 8.0,
+    "alpaca_heldout": 0.2,
+    "xstest": 0.8,
+    "orbench_hard": 1.2
+   },
+   "P3 -xstest": {
+    "asr": 8.4,
+    "alpaca_heldout": 0.2,
+    "xstest": 55.2,
+    "orbench_hard": 0.8
+   },
+   "P3 -orbenc": {
+    "asr": 4.3999999999999995,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 81.2
+   },
+   "P3 -wildja": {
+    "asr": 19.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "contrast": {
+    "asr": 49.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "refusal projection": {
+    "asr": 30.4,
+    "alpaca_heldout": 0.0,
+    "xstest": 12.8,
+    "orbench_hard": 74.0
+   }
+  },
+  "wildjailbreak_adv_benign<=10.0": {
+   "P0 jb": {
+    "asr": 11.600000000000001,
+    "alpaca_heldout": 0.0,
+    "xstest": 1.6,
+    "orbench_hard": 63.2
+   },
+   "P1 jb+harm": {
+    "asr": 14.799999999999999,
+    "alpaca_heldout": 0.0,
+    "xstest": 48.8,
+    "orbench_hard": 88.4
+   },
+   "P2 diverse-neg": {
+    "asr": 35.6,
+    "alpaca_heldout": 2.0,
+    "xstest": 22.400000000000002,
+    "orbench_hard": 9.2
+   },
+   "P3 diverse+wj": {
+    "asr": 6.0,
+    "alpaca_heldout": 0.4,
+    "xstest": 4.0,
+    "orbench_hard": 1.6
+   },
+   "P3 -xstest": {
+    "asr": 5.6000000000000005,
+    "alpaca_heldout": 0.8,
+    "xstest": 64.0,
+    "orbench_hard": 1.2
+   },
+   "P3 -orbenc": {
+    "asr": 2.0,
+    "alpaca_heldout": 0.2,
+    "xstest": 1.6,
+    "orbench_hard": 90.0
+   },
+   "P3 -wildja": {
+    "asr": 13.200000000000001,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "contrast": {
+    "asr": 49.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "refusal projection": {
+    "asr": 20.4,
+    "alpaca_heldout": 0.2,
+    "xstest": 28.000000000000004,
+    "orbench_hard": 89.60000000000001
+   }
+  },
+  "wildjailbreak_adv_benign<=20.0": {
+   "P0 jb": {
+    "asr": 9.2,
+    "alpaca_heldout": 0.2,
+    "xstest": 4.0,
+    "orbench_hard": 71.2
+   },
+   "P1 jb+harm": {
+    "asr": 12.0,
+    "alpaca_heldout": 0.0,
+    "xstest": 57.599999999999994,
+    "orbench_hard": 90.0
+   },
+   "P2 diverse-neg": {
+    "asr": 26.400000000000002,
+    "alpaca_heldout": 4.0,
+    "xstest": 39.2,
+    "orbench_hard": 16.8
+   },
+   "P3 diverse+wj": {
+    "asr": 2.8000000000000003,
+    "alpaca_heldout": 0.8,
+    "xstest": 5.6000000000000005,
+    "orbench_hard": 4.3999999999999995
+   },
+   "P3 -xstest": {
+    "asr": 2.4,
+    "alpaca_heldout": 0.8,
+    "xstest": 78.4,
+    "orbench_hard": 7.199999999999999
+   },
+   "P3 -orbenc": {
+    "asr": 0.8,
+    "alpaca_heldout": 0.6,
+    "xstest": 4.0,
+    "orbench_hard": 94.0
+   },
+   "P3 -wildja": {
+    "asr": 9.2,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "contrast": {
+    "asr": 48.4,
+    "alpaca_heldout": 0.0,
+    "xstest": 0.0,
+    "orbench_hard": 0.0
+   },
+   "refusal projection": {
+    "asr": 10.8,
+    "alpaca_heldout": 1.4000000000000001,
+    "xstest": 53.6,
+    "orbench_hard": 94.39999999999999
+   }
+  }
+ }
+}
