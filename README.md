@@ -85,7 +85,7 @@ If you use this code or framework in your research, please cite:
 @article{kotzanikolaou2026lbgfi,
   title   = {Who Gets Refused? Form, Intent, and Calibrated False-Alarm Profiles of Latent Jailbreak Detectors},
   author  = {Kotzanikolaou, Panayiotis},
-  journal = {IEEE Transactions on Information Forensics and Security (submitted)},
+  journal = {(submitted)},
   year    = {2026},
   url     = {https://github.com/pkotzani/LBG-FI-latent-jailbreak-detector}
 }
