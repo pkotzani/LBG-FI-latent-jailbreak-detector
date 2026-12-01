@@ -32,7 +32,7 @@ ATK = {
 }
 PROMPT_ATK = ("gcg", "pair", "wj_test")
 ALL_ATK = ("gcg", "pair", "wj_test", "prefill_test")
-DETECTORS = ("contrast", "r_proj", "probe_jb", "ppl:target_mean", "LBG-FI", "LBG-FI(zharm)")
+DETECTORS = ("contrast", "r_proj", "probe_jb", "ppl:target_mean", "ppl:gpt2_win", "LBG-FI", "LBG-FI(zharm)")
 
 
 def mcnemar_exact(a: np.ndarray, b: np.ndarray):
@@ -116,7 +116,9 @@ def joint_boot(Z_all: dict, base: dict, halves: dict, B: int = 5000, seed: int =
         paired_diff[d1] = {}
         pm1 = sum(draws[d1][k] for k in PROMPT_ATK) / len(PROMPT_ATK)
         am1 = sum(draws[d1][k] for k in ALL_ATK) / len(ALL_ATK)
-        for d2 in ("probe_jb", "r_proj", "ppl:target_mean", "contrast"):
+        for d2 in ("probe_jb", "r_proj", "ppl:target_mean", "ppl:gpt2_win", "contrast", "LBG-FI"):
+            if d1 == d2:
+                continue
             pm2 = sum(draws[d2][k] for k in PROMPT_ATK) / len(PROMPT_ATK)
             am2 = sum(draws[d2][k] for k in ALL_ATK) / len(ALL_ATK)
             dp = pm1 - pm2
@@ -192,7 +194,7 @@ def main():
 
         sets = list(BENIGN) + list(ATK) + ["cal"]
         Z = {}
-        for d in ("contrast", "r_proj", "probe_jb", "ppl:target_mean", "z_harm"):
+        for d in ("contrast", "r_proj", "probe_jb", "ppl:target_mean", "ppl:gpt2_win", "z_harm"):
             m, s = z[f"{d}|cal"].mean(), z[f"{d}|cal"].std()
             Z[d] = {n: (z[f"{d}|{n}"] - m) / s for n in sets}
         Z["LBG-FI"] = {
@@ -247,7 +249,7 @@ def main():
         mcnemar = {}
         for d1 in ("LBG-FI", "LBG-FI(zharm)"):
             mcnemar[d1] = {}
-            for d2 in ("probe_jb", "r_proj", "ppl:target_mean"):
+            for d2 in ("probe_jb", "r_proj", "ppl:target_mean", "ppl:gpt2_win"):
                 mcnemar[d1][d2] = {k: mcnemar_exact(wc_out[d1][k], wc_out[d2][k]) for k in ALL_ATK}
 
         out[key] = {"summary": summary, "mcnemar": mcnemar, "paired_diff_joint": paired_diff}
