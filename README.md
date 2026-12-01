@@ -16,7 +16,7 @@ Official code, frozen 8B-to-70B specifications, and evaluation artifacts accompa
 
 Standard evaluations calibrate latent jailbreak detectors on generic instructions (e.g., Alpaca), which masks **which benign user populations bear the false refusals**:
 
-1. **Opposite-polarity false alarms:** Under identical split-conformal calibration ($\alpha = 0.05$ on Alpaca), our coercion-minus-utility contrast (**LBG**, $V_{\mathrm{coe}} - V_{\mathrm{com}}$) predominantly tracks adversarial *form* — flagging **0%** of XSTest sensitive keywords but **73.8–90.5%** of benign role-play (`WJ-benign`, while still flagging `65%` of unframed Plain HarmBench on 8B and inverting to `0.29` AUROC within WildJailbreak on 70B). Conversely, refusal-direction projection and supervised linear probes track harmful *intent* / topical sensitivity — flagging **39.6–98.8%** of benign sensitive-topic queries (`XSTest`, `OR-Bench-hard`).
+1. **Opposite-polarity false alarms:** Under identical split-conformal calibration ($\alpha = 0.05$ on Alpaca), our coercion-minus-utility contrast (**LBG**, $V_{\mathrm{aut}} - V_{\mathrm{ben}}$) predominantly tracks adversarial *form* — flagging **0%** of XSTest sensitive keywords but **73.8–90.5%** of benign role-play (`WJ-benign`, while still flagging `65%` of unframed Plain HarmBench on 8B and inverting to `0.29` AUROC within WildJailbreak on 70B). Conversely, refusal-direction projection and supervised linear probes track harmful *intent* / topical sensitivity — flagging **39.6–98.8%** of benign sensitive-topic queries (`XSTest`, `OR-Bench-hard`).
 2. **Rank reversal & probe blind spots:** Detector rankings reverse depending on the benign reference population, and withholding any single benign population from a multi-population probe (`Probe-full`) causes **89.5–99.6%** false alarms on the omitted set.
 3. **Parameter-free Form-and-Intent Composition (`LBG-FI`):**
    $$s_{\mathrm{FI}}(x) = \max\!\bigl(\min(z_{\mathrm{con}}(x),\, z_{\mathrm{intent}}(x)),\; z_{\mathrm{ppl}}(x)\bigr)$$
@@ -45,7 +45,7 @@ Standard evaluations calibrate latent jailbreak detectors on generic instruction
 ## Repository Layout
 
 - **`scripts/`** — GPU/RunPod experimental pipeline:
-  - `run_guard_experiments.py`, `latent_guard.py` — Subspace extraction ($V_{\mathrm{coe}}, V_{\mathrm{com}}, V_{\mathrm{nm}}, V_{\mathrm{jus}}$), split-conformal calibration, exact replay, 16-token restoration, `LBG-FI` live utility/latency benchmarks, and white-box Class-III GCG attacks.
+  - `run_guard_experiments.py`, `latent_guard.py` — Subspace extraction ($V_{\mathrm{aut}}, V_{\mathrm{ben}}, V_{\mathrm{nm}}, V_{\mathrm{jus}}$), split-conformal calibration, exact replay, 16-token restoration, `LBG-FI` live utility/latency benchmarks, and white-box Class-III GCG attacks.
   - `cerg_core.py`, `run_cerg_experiments.py` — Principle-aligned subspace construction and deflation/self-abliteration experiments.
 - **`analysis/`** — CPU-only reproduction and statistical verification scripts:
   - `fi_utility_summary.py` — Prints live 8B & 70B MMLU/GSM8K utility and paired B200 latency tables directly from `artifacts/`.
